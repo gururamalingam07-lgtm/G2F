@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>G2F Fitness Studio | Unisex Gym in Villivakkam, Chennai</title>
+  <meta name="description" content="G2F Fitness Studio is an independent unisex gym in Villivakkam, Chennai, open 5:00 AM to 10:00 PM. Enquire on WhatsApp, call, or get directions to No 5, Janakiram Reddy Colony.">
+  <meta name="theme-color" content="#0C0C0C">
+  <link rel="icon" href="assets/logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="script.js" defer></script>
+
+  <!-- Structured business data. Keep in sync with CONFIG in script.js. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ExerciseGym",
+    "name": "G2F Fitness Studio",
+    "description": "Independent unisex gym in Villivakkam, Chennai.",
+    "telephone": "+91 99410 66960",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No 5, Janakiram Reddy Colony, Teachers Guild Colony",
+      "addressLocality": "Villivakkam, Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600049",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 13.1183973,
+      "longitude": 80.2080781
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "05:00",
+      "closes": "22:00"
+    },
+    "sameAs": ["https://www.instagram.com/g2ffitnessstudio/"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="offer-banner" id="offer-banner" hidden>
+    <p id="offer-text"></p>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-logo" src="assets/logo.jpg" width="760" height="880" alt="G2F Fitness Studio, Unisex Fitness Studio logo">
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Site menu">
+        <ul>
+          <li><a href="#facilities" data-needs="services" hidden>Services</a></li>
+          <li><a href="#memberships" data-needs="plans" hidden>Memberships</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Visit</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="#contact" data-enquire-whatsapp>Enquire</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="menu-label">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-media" role="img" aria-label="Inside G2F Fitness Studio, Villivakkam"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Unisex gym &middot; Villivakkam, Chennai</p>
+        <h1 id="hero-title">Train in Villivakkam, <span class="accent">5 AM to 10 PM.</span></h1>
+        <p class="lead">G2F Fitness Studio is an independent unisex gym on Janakiram Reddy Colony. Start early or finish late, and ask about memberships on WhatsApp or by phone before you visit.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact" data-enquire-whatsapp>Enquire on WhatsApp</a>
+          <a class="btn btn-outline" href="#memberships" data-needs="plans" hidden>View Memberships</a>
+          <a class="btn btn-outline" href="#contact" data-when="no-plans" hidden>Plan Your Visit</a>
+        </div>
+
+        <ul class="hero-facts">
+          <li>Open <span data-config="hours"></span></li>
+          <li>Men and women welcome</li>
+          <li>Janakiram Reddy Colony</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track"><span>Open 5 AM to 10 PM</span><span>Unisex gym</span><span>Villivakkam, Chennai</span><span>Certified trainers</span><span>Enquire on WhatsApp</span><span>Open 5 AM to 10 PM</span><span>Unisex gym</span><span>Villivakkam, Chennai</span><span>Certified trainers</span><span>Enquire on WhatsApp</span></div>
+    </div>
+
+    <!-- 2. Services and facilities (hidden until CONFIG.services has items) -->
+    <section class="section section--grey" id="facilities" aria-labelledby="facilities-title" hidden>
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Training</p>
+          <h2 id="facilities-title">Services &amp; facilities</h2>
+        </div>
+        <div class="card-grid" id="service-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3. Memberships (hidden until CONFIG.plans has items) -->
+    <section class="section" id="memberships" aria-labelledby="memberships-title" hidden>
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Memberships</p>
+          <h2 id="memberships-title">Choose your plan</h2>
+          <p>Prices are in Indian rupees (INR). Confirm the current offer on WhatsApp before you join.</p>
+        </div>
+        <div class="plan-grid" id="plan-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. About -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">About the studio</p>
+          <h2 id="about-title">An independent gym, open to everyone.</h2>
+          <p>G2F Fitness Studio is an independent unisex gym in Villivakkam, Chennai. Men and women are welcome to train here.</p>
+          <p>We open at 5:00 AM and close at 10:00 PM, so you can fit a session in before work or after it.</p>
+          <p>Not sure which plan suits you? Message us on WhatsApp or call, then visit to see the gym for yourself.</p>
+        </div>
+        <dl class="facts">
+          <div>
+            <dt>Opening hours</dt>
+            <dd data-config="hours"></dd>
+          </div>
+          <div>
+            <dt>Format</dt>
+            <dd>Unisex gym</dd>
+          </div>
+          <div>
+            <dt>Area</dt>
+            <dd>Villivakkam, Chennai 600049</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 5. FAQ (only questions the client has answered) -->
+    <section class="section section--grey" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Quick answers</h2>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>What are your opening hours?</summary>
+            <p>We are open from <span data-config="hours"></span>.</p>
+          </details>
+          <details>
+            <summary>Where are you?</summary>
+            <p>We are at <span data-config="address"></span>. Use Get Directions in the Visit section for navigation.</p>
+          </details>
+          <details>
+            <summary>Is the gym unisex?</summary>
+            <p>Yes. G2F Fitness Studio is a unisex gym, and men and women are welcome.</p>
+          </details>
+          <details>
+            <summary>How do I enquire about memberships?</summary>
+            <p>Message us on WhatsApp or call. Tell us which plan you are interested in and we will reply with the details.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Visit or enquire</p>
+          <h2 id="contact-title">Come in, or message us first.</h2>
+          <address><span data-config="address"></span></address>
+          <p class="hours-line">Open <span data-config="hours"></span></p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary btn-block" href="#contact" data-whatsapp-link>Enquire on WhatsApp</a>
+          <a class="btn btn-outline btn-block" href="#contact" data-phone-link>Call <span data-config="phone"></span></a>
+          <a class="btn btn-outline btn-block" href="#contact" data-directions-link target="_blank" rel="noopener">Get Directions</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img class="footer-logo" src="assets/logo.jpg" width="760" height="880" alt="G2F Fitness Studio logo">
+        <p class="footer-brand">G2F Fitness Studio</p>
+        <p>Unisex gym &middot; Janakiram Reddy Colony, Villivakkam, Chennai</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="#facilities" data-needs="services" hidden>Services</a></li>
+          <li><a href="#memberships" data-needs="plans" hidden>Memberships</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Visit &amp; contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <ul>
+          <li><a href="https://www.instagram.com/g2ffitnessstudio/?hl=en" data-instagram-link target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="container copyright">&copy; 2026 G2F Fitness Studio. All rights reserved.</p>
+  </footer>
+
+  <nav class="mobile-cta" aria-label="Quick contact" hidden>
+    <a class="btn btn-outline" href="#contact" data-phone-link>Call</a>
+    <a class="btn btn-primary" href="#contact" data-whatsapp-link>WhatsApp</a>
+    <a class="btn btn-outline" href="#contact" data-directions-link target="_blank" rel="noopener">Directions</a>
+  </nav>
+</body>
+</html>
